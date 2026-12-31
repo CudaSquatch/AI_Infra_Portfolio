@@ -27,7 +27,7 @@ AI_Infra is a functional software prototype exploring **how compute telemetry be
 | **8** report formats with CSV/PDF export | **20** browser checks passed |
 | Incident → readiness → improvement workflow | **9** Docker Compose checks passed |
 
-*Recorded against the v0.2 software release on October 20, 2026. These are functional test results, not production uptime, capacity, customer deployment, or hardware compatibility measurements.*
+*Historical application CI: v0.2, October 20, 2026, revision `40016fb44977ac9c380fdac6e0a5cfb805cb0cd1`. These are functional test results, not production uptime, capacity, customer deployment, or hardware compatibility measurements.*
 
 ## Implemented capabilities
 
@@ -79,3 +79,7 @@ The application uses a three-project modular monolith: **Platform.Core** (simula
 Native Linux CI has validated defined application, database, browser and Compose workflows. Real hardware onboarding, Windows-host repeat, backup/recovery, HTTPS, and production security and performance validation remain further work. **No public interactive demo is deployed.**
 
 [Architecture →](docs/ARCHITECTURE.md) · [Detailed validation →](docs/VALIDATION.md)
+
+## Verify this evidence package
+
+Run `python -m unittest discover -s tests -v` and `python scripts/check_portfolio.py` from a checkout with Python 3.10 or newer. The offline check validates the local inline links, all ten walkthrough PNG references and basic PNG signatures in the committed portfolio. It does not rerun the separately maintained application, assess image contents, verify external URLs or establish new operational results.
