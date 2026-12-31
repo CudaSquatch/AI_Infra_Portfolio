@@ -35,7 +35,7 @@ A reproducible **GPU thermal degradation** scenario models GPU-01 temperature ri
 
 ## Evidence and outcomes
 
-The October 20, 2026 v0.2 validation record reports **31 unit tests, 14 integration/API tests, 20 published-app browser checks and 9 native Docker Compose smoke checks passed** on the documented CI environments.
+The [October 20, 2026 v0.2 validation record](VALIDATION.md) for application revision `40016fb44977ac9c380fdac6e0a5cfb805cb0cd1` reports **31 unit tests, 14 integration/API tests, 20 published-app browser checks and 9 native Docker Compose smoke checks passed** on the documented CI environments.
 
 This establishes a tested software workflow in a controlled setting. It does not demonstrate measured savings, uptime improvements, customer adoption, production scalability or true hardware repair effectiveness.
 

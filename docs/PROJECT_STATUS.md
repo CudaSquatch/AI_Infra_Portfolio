@@ -1,6 +1,6 @@
 # Scope, Status and Next Engineering Steps
 
-**Reference revision:** AI_Infra v0.2 engineering review, October 20, 2026. Features documented here are from the private source implementation. The public-facing portfolio is a separate documentation-and-screenshot repository.
+**Historical reference:** AI_Infra v0.2 engineering review, October 20, 2026; recorded CI revision `40016fb44977ac9c380fdac6e0a5cfb805cb0cd1`. This is not a current application status audit. Features documented here are from the private source implementation. The public-facing portfolio is a separate documentation-and-screenshot repository.
 
 | Workstream | Status | Boundary |
 | --- | --- | --- |

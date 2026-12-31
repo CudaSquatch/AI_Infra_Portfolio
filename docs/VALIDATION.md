@@ -2,7 +2,7 @@
 
 **Validation record:** v0.2, October 20, 2026, from the separately maintained private engineering implementation. This portfolio summarizes recorded results; rebuilding the portfolio does not rerun the application test suites.
 
-## Native CI evidence
+## Historical application CI evidence
 
 The documented successful GitHub Actions run tested application commit `40016fb44977ac9c380fdac6e0a5cfb805cb0cd1` using a Linux runner and native PostgreSQL 17.11-alpine, followed by a Release build/publish and Docker Compose smoke tests.
 
@@ -19,6 +19,8 @@ The documented successful GitHub Actions run tested application commit `40016fb4
 Browser checks included published JavaScript delivery, authentication, changing simulated telemetry, history, thermal failure detection, preserved incident evidence, owner/actions, program risk, Five Whys, versioned solution trial/review, DMAIC, exploratory SPC, report exports and demo-mode safeguards.
 
 An actual integration issue was found during verification: normal pages could render while the production Blazor framework script was missing. The release fixed asset delivery and added published-browser regression checks, rather than treating a successful page response as proof of interactive functionality.
+
+The revision identifies the recorded application CI run, not the current application default branch. Screenshot-by-screenshot capture revisions are not separately recorded in this portfolio; the package checker verifies references and PNG signatures only. No newer private application results have been incorporated here.
 
 ## Interpret results precisely
 

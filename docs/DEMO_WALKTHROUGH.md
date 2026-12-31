@@ -1,6 +1,6 @@
 # Application Walkthrough
 
-These ten screenshots were captured from the **compiled Blazor application running in a synthetic test workspace**. They are not mockups. Some captures display an `example.test` test-login identifier, not a real account.
+These ten screenshots were captured from the **compiled Blazor application running in a synthetic test workspace**. They are not mockups. Some captures display an `example.test` test-login identifier, not a real account. Individual capture revision identifiers are not separately recorded; consult the [historical application validation record](VALIDATION.md) for the pinned CI revision and test results.
 
 ## 1. Operations overview
 
